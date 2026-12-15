@@ -27,21 +27,21 @@
 
 ## About Me
 
-I'm a final-year BSc Computer Science (Data Science & AI) student at the University of Dundee, on track for a First, seeking a **post-graduate role in Data, AI or Software Engineering starting 2027**.
+I'm a final-year BSc Computer Science (Data Science & AI) student at the University of Dundee, on track for a First, seeking a **graduate role in Data, AI or Software Engineering from June 2027**.
 
-- **Data Engineering** - real-time streaming (SSE → ClickHouse → Grafana → BigQuery, 58.9M+ live events, zero drops in a 10× synthetic burst stress test(5,655 ev/s)) · event-driven pipelines (Kafka, Airflow, AWS/GCP) · batch medallion (Databricks DLT → dbt → Azure SQL → Power BI)
-- **AI Engineering** - 3-layer anomaly detection at 0.92 held-out macro-F1 · agentic RAG gated by RAGAS · System One (TypeSafe Jev) typed decision layer - 18× cheaper judgments, 83% human-verdict agreement · 3 QLoRA variants of Qwen3-14B promoted by a statistical gate (7.0× F2P) · Global LSTM forecasting with weekly Airflow retraining and statistically-gated promotion (StockLens)
-- **Software Engineering** - full-stack cloud apps (React, Flask/FastAPI, AWS/GCP, CI/CD) · self-built MCP server with OAuth 2.1 PKCE · **8,300+ automated tests & assertions** across six projects under CI quality gates - including the DevSync k6 regression gate, its GKE/K8s deployment extension, and OIDC zero-static-secret pipelines
+- **Data Engineering** - real-time streaming (SSE → ClickHouse → Grafana → BigQuery; WikiStream captured over 58M events in Aug 2026 with zero drops, bursts to 5,655 ev/s, and 410 CI tests) · event-driven pipelines (Kafka, Airflow, AWS/GCP) · batch medallion (Databricks DLT → dbt → Azure SQL → Power BI: 153,380 rows ingested → 153,377 Silver rows; 16-model dbt star schema (PostgreSQL + T-SQL); Power BI over Azure SQL, 155.6K requests, 88 countries)
+- **AI Engineering** - 3-layer anomaly detection at **0.94 macro-F1 on a temporal holdout** · agentic RAG recall 0.708 vs 0.350 (precision 0.874) on a 50-query golden set, gated by RAGAS · System One (TypeSafe Jev) typed decision layer - 18× cheaper judgments, 83% human-verdict agreement · 3 QLoRA variants of Qwen3-14B promoted by a statistical gate (7.0× F2P (17.20% vs 2.46%), P2P 90.10%) · GlobalLSTM forecasting with weekly Airflow retraining and McNemar-gated promotion (StockLens: GlobalLSTM 53.17% vs 50.83% HistGradientBoosting, n=2,221)
+- **Software Engineering** - full-stack cloud apps (React, Flask/FastAPI, AWS/GCP, CI/CD) · self-built MCP servers (StockLens 16 tools OAuth 2.1 PKCE; LAAD 12 tools) · every flagship gated by its own suite — DevSync 1,967 tests, LAAD 2,540, SWE-Qwen 1,886, StockLens 1,844 backend (90% coverage), W3C 875 pytest + 128 dbt, WikiStream 410 (counts on each repo) · DevSync ran on GKE Standard in Sep 2026 with a k6 gate of 41.5ms p95 · OIDC zero-static-secret pipelines
 
-I treat reliability, observability, and long-term maintainability as non-negotiable from the start, not retrofitted after the fact. Dead-letter routing, schema-on-write validation, parity checks, k6 gates that fail on P95 regressions, OpenTelemetry traces (OTLP → Collector → Jaeger) across 4 services with W3C propagation through Kafka headers, pipelines that retry transient blips and abort on real failure, and code written to be read more often than it is written - to outlive the dependencies it sits on top of.
+I treat reliability, observability, and long-term maintainability as non-negotiable from the start, not retrofitted after the fact. Dead-letter routing, schema-on-write validation, parity checks, k6 gates that fail on P95 regressions, OpenTelemetry traces (OTLP → Collector → Jaeger) across the LAAD pipeline with W3C propagation through Kafka headers, pipelines that retry transient blips and abort on real failure, and code written to be read more often than it is written - to outlive the dependencies it sits on top of.
 
 - 🎓 BSc (Hons) Computer Science _(Data Science & AI)_ - expected graduation _June 2027_
-- 🏆 AWS Academy - [Machine Learning Foundations](https://www.credly.com/badges/0c546295-6fe4-4055-b9eb-bed62233dce7/linked_in_profile)
-- 🏅 Microsoft Learn - [Foundations of Azure AI: Concepts, Capabilities, and Implementation](https://www.linkedin.com/learning/certificates/e3dc3610a320ee93d032317f3906e12d09f41da322c5fc1c94d272cef7f224c9)
-- 🏆 AWS Academy - [Cloud Foundations](https://www.credly.com/badges/c4f6bb59-3638-48fe-8c0b-af5c3976731d/print)
+- 🏆 AWS Academy - [Machine Learning Foundations](https://www.credly.com/badges/0c546295-6fe4-4055-b9eb-bed62233dce7/linked_in_profile) - Feb 2025
+- 🏅 Microsoft Learn - [Foundations of Azure AI: Concepts, Capabilities, and Implementation](https://www.linkedin.com/learning/certificates/e3dc3610a320ee93d032317f3906e12d09f41da322c5fc1c94d272cef7f224c9) - Oct 2024
+- 🏆 AWS Academy - [Cloud Foundations](https://www.credly.com/badges/c4f6bb59-3638-48fe-8c0b-af5c3976731d/print) - Mar 2024
 - 📍 Based in Dundee, Scotland - open to relocation
 
-</br>
+<br>
 
 <p align="center"><strong>See pinned repos at the bottom!</strong></p>
 
@@ -73,6 +73,9 @@ I treat reliability, observability, and long-term maintainability as non-negotia
 <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&labelColor=000000&logo=redis"></a>
 <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&labelColor=000000&logo=pandas"></a>
 <a href="https://powerbi.microsoft.com/"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=000000&logo=powerbi"></a>
+<a href="https://delta.io/"><img src="https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge&labelColor=000000&logo=deltalake"></a>
+<a href="https://openlineage.io/"><img src="https://img.shields.io/badge/OpenLineage-FF5500?style=for-the-badge&labelColor=000000&logo=openlineage"></a>
+<a href="https://alembic.sqlalchemy.org/"><img src="https://img.shields.io/badge/Alembic-000000?style=for-the-badge&labelColor=000000&logo=alembic"></a>
 
 ### AI Engineering
 
@@ -87,6 +90,9 @@ I treat reliability, observability, and long-term maintainability as non-negotia
 <a href="https://wandb.ai/"><img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&labelColor=000000&logo=weightsandbiases"></a>
 <a href="https://xgboost.readthedocs.io/"><img src="https://img.shields.io/badge/XGBoost-AA0000?style=for-the-badge&labelColor=000000"></a>
 <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&labelColor=000000&logo=scikit-learn"></a>
+<a href="https://langfuse.com/"><img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&labelColor=000000&logo=langfuse"></a>
+<a href="https://www.trychroma.com/"><img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&labelColor=000000&logo=chromadb"></a>
+<a href="https://optuna.org/"><img src="https://img.shields.io/badge/Optuna-000000?style=for-the-badge&labelColor=000000&logo=optuna"></a>
 
 ### Software Engineering & Cloud
 
@@ -108,6 +114,9 @@ I treat reliability, observability, and long-term maintainability as non-negotia
 <a href="https://opentelemetry.io/"><img src="https://img.shields.io/badge/OpenTelemetry-FFFFFF?style=for-the-badge&labelColor=000000&logo=opentelemetry"></a>
 <a href="https://www.jaegertracing.io/"><img src="https://img.shields.io/badge/Jaeger-E8472B?style=for-the-badge&labelColor=000000&logo=jaeger"></a>
 <a href="https://docs.pytest.org/"><img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&labelColor=000000&logo=pytest"></a>
+<a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&labelColor=000000&logo=kubernetes"></a>
+<a href="https://expo.dev/"><img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&labelColor=000000&logo=expo"></a>
+<a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&labelColor=000000&logo=flask"></a>
 
 ---
 
@@ -126,7 +135,7 @@ I treat reliability, observability, and long-term maintainability as non-negotia
 <br>
 
 <div align="center">
-  <strong>Open to roles starting July 2027 in Data, AI &amp; Software Engineering</strong><br><br>
+  <strong>Open to roles starting June 2027 in Data, AI &amp; Software Engineering</strong><br><br>
   <a href="https://linkedin.com/in/ahmed-ikram-student"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc3NyAxMy4wMTlIMy41NlY5aDMuNTU0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDU0QzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg=="></a>
   <a href="mailto:ahmedikram30@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </div>
