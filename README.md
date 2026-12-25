@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Seeking_Post--Graduate_Role_2027-forestgreen?style=for-the-badge&labelColor=000000&logo=briefcase&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-Seeking_2027_Graduate_Role-forestgreen?style=for-the-badge&labelColor=000000&logo=briefcase&logoColor=white">
 </p>
 
 ---
@@ -123,13 +123,9 @@ I treat reliability, observability, and long-term maintainability as non-negotia
 ## GitHub Stats & Contributions
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AhmedIkram05&show_icons=true&theme=react&hide_border=true&hide=issues,stars&include_all_commits=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedIkram05&layout=compact&theme=react&hide_border=true&card_width=400" height="150" alt="languages graph" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AhmedIkram05&show_icons=true&theme=react&hide_border=true&hide=issues,stars&include_all_commits=true" height="150" alt="stats graph" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AhmedIkram05&layout=compact&theme=react&hide_border=true&card_width=400" height="150" alt="languages graph" />
   <img src="https://streak-stats.demolab.com/?user=AhmedIkram05&theme=react&hide_border=true&v=2" height="150" alt="streak graph" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AhmedIkram05&color=blue&style=flat-square&label=PROFILE+VIEWS" alt="profile views" />
 </div>
 
 <br>
